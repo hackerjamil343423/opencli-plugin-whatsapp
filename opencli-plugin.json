@@ -1,0 +1,6 @@
+{
+  "name": "whatsapp",
+  "version": "0.1.0",
+  "description": "WhatsApp Web commands for OpenCLI: list chats, read, search, unread and send messages",
+  "opencli": ">=2.0.3"
+}

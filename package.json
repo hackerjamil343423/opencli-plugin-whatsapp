@@ -1,0 +1,15 @@
+{
+  "name": "opencli-plugin-whatsapp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "WhatsApp Web commands for OpenCLI: list chats, read, search, unread and send messages",
+  "keywords": ["opencli", "opencli-plugin", "whatsapp", "cli"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hackerjamil343423/opencli-plugin-whatsapp.git"
+  },
+  "peerDependencies": {
+    "@jackwener/opencli": ">=2.0.3"
+  }
+}
